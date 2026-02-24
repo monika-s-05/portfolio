@@ -49,13 +49,4 @@ portfolio/
 ---
 
 
-
-## 📧 Contact
-
-Monika S  
-Karur, Tamil Nadu  
-Email: monikasanthakumar819@gmail.com  
-
----
-
 © 2026 Monika S | All Rights Reserved
