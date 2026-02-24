@@ -8,14 +8,13 @@ This portfolio showcases my technical skills, projects, and contact details in a
 
 ## 🚀 Features
 
-- Animated particle background
 - Typing text animation
 - Smooth scrolling navigation
 - Scroll reveal animations
 - Glassmorphism UI design
 - Responsive layout (Mobile Friendly)
 - Interactive hover effects
-- Modern dark theme
+
 
 ---
 
@@ -24,7 +23,6 @@ This portfolio showcases my technical skills, projects, and contact details in a
 - HTML5
 - CSS3
 - JavaScript
-- Particles.js
 - Google Fonts
 
 ---
